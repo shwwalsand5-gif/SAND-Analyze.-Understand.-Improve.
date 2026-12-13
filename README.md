@@ -105,7 +105,7 @@ pkg install git bash curl jq nano nmap -y
 
 الخطوة الثالثة: تحميل المشروع
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/shwwalsand5-gif/SAND-Analyze.-Understand.-Improve.
 
 الخطوة الرابعة: الدخول إلى مجلد الأداة
 
@@ -133,7 +133,7 @@ sudo apt install git bash curl jq nano nmap -y
 
 الخطوة الثالثة: تحميل المشروع
 
-git clone YOUR_REPOSITORY_URL
+git clone [YOUR_REPOSITORY_URL](https://github.com/shwwalsand5-gif/SAND-Analyze.-Understand.-Improve.)
 
 الخطوة الرابعة: الدخول إلى المجلد
 
